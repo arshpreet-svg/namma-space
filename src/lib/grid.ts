@@ -6,6 +6,7 @@ export const nav = {
   grid: null as NavGrid | null,
   plan: null as NavGrid | null,
   relaxed: null as NavGrid | null,
+  tight: null as NavGrid | null,
 };
 
 export function setGrid(grid: NavGrid) {
@@ -13,6 +14,8 @@ export function setGrid(grid: NavGrid) {
   nav.plan = grid.inflate(AGENT_RADIUS);
   nav.relaxed = grid.inflate(0.18, false);
   nav.relaxed.allowUnknown = true;
+  nav.tight = grid.inflate(0.08, false);
+  nav.tight.allowUnknown = true;
 }
 
 export function isBlocked(x: number, z: number): boolean {

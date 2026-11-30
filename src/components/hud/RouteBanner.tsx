@@ -8,6 +8,7 @@ export function RouteBanner() {
   const destId = useStore((s) => s.destId);
   const nav = useStore((s) => s.nav);
   const risk = useStore((s) => s.risk);
+  const pathLen = useStore((s) => s.path.length);
   const arrived = useStore((s) => s.arrived);
   const dest = poiById(destId);
   const arrivedPoi = poiById(arrived);
@@ -23,7 +24,7 @@ export function RouteBanner() {
   if (!dest) return null;
 
   const a = nav?.angle ?? 0;
-  let line = 'CALCULATING ROUTE';
+  let line = pathLen === 0 ? 'NO ROUTE FOUND' : 'CALCULATING ROUTE';
   if (nav) {
     if (Math.abs(a) > 30) line = a > 0 ? 'TURN RIGHT' : 'TURN LEFT';
     else if (nav.next && nav.next !== 'straight') line = `CONTINUE ${Math.round(nav.toCorner)} M`;

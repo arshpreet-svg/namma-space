@@ -22,6 +22,11 @@ export function findPath(sx: number, sz: number, gx: number, gz: number): Route 
     target = snap(relaxed, gx, gz);
     res = target ? astar(relaxed, sx, sz, target[0], target[1]) : null;
   }
+  if (!res && nav.tight) {
+    used = nav.tight;
+    target = snap(nav.tight, gx, gz);
+    res = target ? astar(nav.tight, sx, sz, target[0], target[1]) : null;
+  }
   if (!res) return null;
   let pred = 0;
   let unk = 0;
@@ -33,7 +38,7 @@ export function findPath(sx: number, sz: number, gx: number, gz: number): Route 
   }
   const out = res.points.map((p) => [p[0], p[1]] as Pt) as Route;
   const len = Math.max(res.length, 0.01);
-  out.risk = { pred: Math.round((100 * pred) / len), unk: Math.round((100 * unk) / len), relaxed: used === relaxed };
+  out.risk = { pred: Math.round((100 * pred) / len), unk: Math.round((100 * unk) / len), relaxed: used !== plan };
   return out;
 }
 
