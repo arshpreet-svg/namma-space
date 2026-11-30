@@ -3,7 +3,7 @@
 Turn a phone walkthrough video of an indoor space into an interactive 3D web twin: walk it in first person, tag and search points of interest (POIs), and get obstacle-aware walking routes. Built for Techfest 2026-27, Namma Space.
 
 **Live app:** https://arshpreet-svg.github.io/namma-space/?scene=office&nocine
-Other scenes: `?scene=rack`, `?scene=fabric`, `?scene=derelict`. Remove `nocine` to play the intro.
+Other scenes: `?scene=classroom`, `?scene=wa1129`, `?scene=rack`, `?scene=fabric`, `?scene=derelict`. Remove `nocine` to play the intro.
 
 ## Contents
 
@@ -123,7 +123,7 @@ Each scene lives in `public/scenes/<id>/`:
 
 To add a scene, copy those five files into a new folder and open `?scene=<folder>`.
 
-Bundled scenes, all from stock video clips:
+Bundled scenes. `office`, `rack`, `fabric` and `derelict` are from stock video clips; `classroom` and `wa1129` are classroom scenes reconstructed by the team pipeline from classroom video clips:
 
 | Scene | Description | POIs |
 |---|---|---|
@@ -131,6 +131,8 @@ Bundled scenes, all from stock video clips:
 | `rack` | High-bay pallet aisle | 20 |
 | `fabric` | Fabric storage racks | 28 |
 | `derelict` | Derelict warehouse hall | 8 |
+| `classroom` | Empty classroom | 16 |
+| `wa1129` | Classroom with desks and chairs (WhatsApp clip, 29 Nov) | 67 |
 
 ## Run it
 
@@ -174,7 +176,7 @@ The original Vite viewer, the 3-panel and 5-panel comparison videos and the raw 
 
 ## Known limits
 
-- The bundled scenes were reconstructed from short stock clips, not from a space the team captured. They have little observed floor, so some routes cross inferred floor and the app flags this. A few POIs sit outside the walkable area and have no route (two in the office scene, one in the rack scene).
+- Four of the six bundled scenes (office, rack, fabric, derelict) were reconstructed from short stock clips, not from a space the team captured. They have little observed floor, so some routes cross inferred floor and the app flags this. A few POIs sit outside the walkable area and have no route (two in the office scene, one in the rack scene).
 - Reconstruction quality on dense rooms with many similar chairs and desks is weak, as the classroom check showed.
 - The Android capture app (`vortex-capture/`) is source only. It has not been built or run on a device.
 - Reconstruction does not run on a Mac or in the browser.
