@@ -1,0 +1,319 @@
+[
+ {
+  "id": "blinds-1",
+  "label": "Blinds",
+  "kind": "object",
+  "position": [
+   2.24,
+   -0.11
+  ],
+  "tags": [
+   "blinds",
+   "decor"
+  ],
+  "height": 1.48,
+  "bbox": [
+   2.21,
+   -0.22,
+   2.25,
+   -0.0
+  ]
+ },
+ {
+  "id": "cabinet-1",
+  "label": "Cabinet",
+  "kind": "object",
+  "position": [
+   1.75,
+   0.18
+  ],
+  "tags": [
+   "cabinet",
+   "storage"
+  ],
+  "height": 1.78,
+  "bbox": [
+   1.48,
+   0.12,
+   2.26,
+   0.24
+  ]
+ },
+ {
+  "id": "chair-1",
+  "label": "Chair 1",
+  "kind": "object",
+  "position": [
+   0.76,
+   0.14
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": 1.18,
+  "bbox": [
+   0.64,
+   0.09,
+   1.06,
+   0.23
+  ]
+ },
+ {
+  "id": "chair-2",
+  "label": "Chair 2",
+  "kind": "object",
+  "position": [
+   1.31,
+   0.12
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": 1.44,
+  "bbox": [
+   1.0,
+   0.08,
+   1.65,
+   0.22
+  ]
+ },
+ {
+  "id": "chair-3",
+  "label": "Chair 3",
+  "kind": "object",
+  "position": [
+   1.84,
+   0.12
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": 1.46,
+  "bbox": [
+   1.56,
+   0.05,
+   2.19,
+   0.23
+  ]
+ },
+ {
+  "id": "clock-1",
+  "label": "Clock",
+  "kind": "object",
+  "position": [
+   1.09,
+   -0.2
+  ],
+  "tags": [
+   "clock",
+   "decor"
+  ],
+  "height": 0.97,
+  "bbox": [
+   1.07,
+   -0.23,
+   1.13,
+   -0.18
+  ]
+ },
+ {
+  "id": "desk-1",
+  "label": "Desk",
+  "kind": "object",
+  "position": [
+   1.29,
+   0.12
+  ],
+  "tags": [
+   "desk",
+   "dining"
+  ],
+  "height": 1.63,
+  "bbox": [
+   0.81,
+   0.08,
+   1.84,
+   0.19
+  ]
+ },
+ {
+  "id": "door-1",
+  "label": "Door",
+  "kind": "object",
+  "position": [
+   2.03,
+   -0.07
+  ],
+  "tags": [
+   "access",
+   "door",
+   "doorway",
+   "entrance",
+   "exit"
+  ],
+  "height": 1.87,
+  "bbox": [
+   1.77,
+   -0.26,
+   2.26,
+   0.19
+  ]
+ },
+ {
+  "id": "lamp-1",
+  "label": "Lamp",
+  "kind": "object",
+  "position": [
+   1.68,
+   -0.09
+  ],
+  "tags": [
+   "decor",
+   "lamp"
+  ],
+  "height": 0.97,
+  "bbox": [
+   1.53,
+   -0.17,
+   2.14,
+   0.07
+  ]
+ },
+ {
+  "id": "poster-1",
+  "label": "Poster",
+  "kind": "object",
+  "position": [
+   2.2,
+   -0.18
+  ],
+  "tags": [
+   "decor",
+   "poster"
+  ],
+  "height": 0.97,
+  "bbox": [
+   2.2,
+   -0.32,
+   2.21,
+   -0.04
+  ]
+ },
+ {
+  "id": "rug-1",
+  "label": "Rug",
+  "kind": "object",
+  "position": [
+   1.13,
+   0.32
+  ],
+  "tags": [
+   "decor",
+   "rug"
+  ],
+  "height": 1.66,
+  "bbox": [
+   0.99,
+   0.31,
+   1.27,
+   0.32
+  ]
+ },
+ {
+  "id": "shelf-1",
+  "label": "Shelf",
+  "kind": "object",
+  "position": [
+   1.51,
+   0.07
+  ],
+  "tags": [
+   "rack",
+   "shelf",
+   "shelving",
+   "stock",
+   "storage"
+  ],
+  "height": 1.56,
+  "bbox": [
+   0.9,
+   -0.15,
+   2.19,
+   0.19
+  ]
+ },
+ {
+  "id": "table-1",
+  "label": "Table",
+  "kind": "object",
+  "position": [
+   0.99,
+   0.1
+  ],
+  "tags": [
+   "dining",
+   "table"
+  ],
+  "height": 1.23,
+  "bbox": [
+   0.77,
+   0.07,
+   1.44,
+   0.15
+  ]
+ },
+ {
+  "id": "vase-1",
+  "label": "Vase",
+  "kind": "object",
+  "position": [
+   1.08,
+   -0.21
+  ],
+  "tags": [
+   "decor",
+   "vase"
+  ],
+  "height": 0.97,
+  "bbox": [
+   1.06,
+   -0.24,
+   1.12,
+   -0.17
+  ]
+ },
+ {
+  "id": "zone-entry",
+  "label": "Walk start",
+  "kind": "zone",
+  "position": [
+   0.0,
+   0.0
+  ],
+  "tags": [
+   "start",
+   "entry",
+   "entrance",
+   "aisle"
+  ],
+  "height": 1.0
+ },
+ {
+  "id": "zone-end",
+  "label": "Walk end",
+  "kind": "zone",
+  "position": [
+   0.18,
+   -0.07
+  ],
+  "tags": [
+   "end",
+   "far end",
+   "aisle"
+  ],
+  "height": 1.0
+ }
+]

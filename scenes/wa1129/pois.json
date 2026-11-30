@@ -1,0 +1,1336 @@
+[
+ {
+  "id": "bench-1",
+  "label": "Bench",
+  "kind": "object",
+  "position": [
+   -5.23,
+   -21.03
+  ],
+  "tags": [
+   "bench",
+   "seating"
+  ],
+  "height": -0.67,
+  "bbox": [
+   -6.15,
+   -21.12,
+   -4.53,
+   -20.93
+  ]
+ },
+ {
+  "id": "chair-27",
+  "label": "Chair 1",
+  "kind": "object",
+  "position": [
+   -5.19,
+   -8.78
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": 0.17,
+  "bbox": [
+   -5.5,
+   -9.07,
+   -4.71,
+   -8.57
+  ]
+ },
+ {
+  "id": "chair-2",
+  "label": "Chair 2",
+  "kind": "object",
+  "position": [
+   -14.43,
+   -2.2
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": 0.76,
+  "bbox": [
+   -15.14,
+   -2.68,
+   -13.51,
+   -1.93
+  ]
+ },
+ {
+  "id": "chair-44",
+  "label": "Chair 3",
+  "kind": "object",
+  "position": [
+   -2.66,
+   -13.28
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.22,
+  "bbox": [
+   -2.83,
+   -13.34,
+   -2.48,
+   -13.21
+  ]
+ },
+ {
+  "id": "chair-38",
+  "label": "Chair 4",
+  "kind": "object",
+  "position": [
+   -4.25,
+   -12.97
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.14,
+  "bbox": [
+   -4.49,
+   -13.5,
+   -3.86,
+   -12.61
+  ]
+ },
+ {
+  "id": "chair-17",
+  "label": "Chair 5",
+  "kind": "object",
+  "position": [
+   -7.03,
+   -11.48
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.06,
+  "bbox": [
+   -7.64,
+   -11.68,
+   -6.63,
+   -11.14
+  ]
+ },
+ {
+  "id": "chair-6",
+  "label": "Chair 6",
+  "kind": "object",
+  "position": [
+   -4.78,
+   -13.48
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.28,
+  "bbox": [
+   -5.25,
+   -13.83,
+   -4.26,
+   -13.13
+  ]
+ },
+ {
+  "id": "chair-43",
+  "label": "Chair 7",
+  "kind": "object",
+  "position": [
+   -8.29,
+   -10.99
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": 0.65,
+  "bbox": [
+   -8.45,
+   -11.12,
+   -8.12,
+   -10.83
+  ]
+ },
+ {
+  "id": "chair-24",
+  "label": "Chair 8",
+  "kind": "object",
+  "position": [
+   -7.78,
+   -11.59
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": 0.11,
+  "bbox": [
+   -8.0,
+   -11.86,
+   -7.29,
+   -11.44
+  ]
+ },
+ {
+  "id": "chair-28",
+  "label": "Chair 9",
+  "kind": "object",
+  "position": [
+   -3.26,
+   -15.53
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.45,
+  "bbox": [
+   -3.69,
+   -15.6,
+   -2.83,
+   -15.43
+  ]
+ },
+ {
+  "id": "chair-34",
+  "label": "Chair 10",
+  "kind": "object",
+  "position": [
+   -11.8,
+   -9.18
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": 0.08,
+  "bbox": [
+   -11.94,
+   -9.42,
+   -11.72,
+   -8.98
+  ]
+ },
+ {
+  "id": "chair-31",
+  "label": "Chair 11",
+  "kind": "object",
+  "position": [
+   -5.17,
+   -14.75
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -1.03,
+  "bbox": [
+   -5.28,
+   -15.26,
+   -5.05,
+   -14.33
+  ]
+ },
+ {
+  "id": "chair-1",
+  "label": "Chair 12",
+  "kind": "object",
+  "position": [
+   -9.56,
+   -11.5
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": 0.03,
+  "bbox": [
+   -10.16,
+   -11.79,
+   -8.63,
+   -11.34
+  ]
+ },
+ {
+  "id": "chair-14",
+  "label": "Chair 13",
+  "kind": "object",
+  "position": [
+   -2.2,
+   -17.4
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.57,
+  "bbox": [
+   -2.87,
+   -17.61,
+   -1.44,
+   -17.28
+  ]
+ },
+ {
+  "id": "chair-11",
+  "label": "Chair 14",
+  "kind": "object",
+  "position": [
+   -6.88,
+   -13.93
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.35,
+  "bbox": [
+   -7.5,
+   -14.04,
+   -6.55,
+   -13.85
+  ]
+ },
+ {
+  "id": "chair-12",
+  "label": "Chair 15",
+  "kind": "object",
+  "position": [
+   -4.98,
+   -15.68
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.48,
+  "bbox": [
+   -5.15,
+   -15.86,
+   -4.75,
+   -15.54
+  ]
+ },
+ {
+  "id": "chair-22",
+  "label": "Chair 16",
+  "kind": "object",
+  "position": [
+   -9.72,
+   -12.25
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.06,
+  "bbox": [
+   -10.2,
+   -12.87,
+   -8.91,
+   -11.8
+  ]
+ },
+ {
+  "id": "chair-46",
+  "label": "Chair 17",
+  "kind": "object",
+  "position": [
+   -8.2,
+   -14.05
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": 0.09,
+  "bbox": [
+   -8.84,
+   -14.31,
+   -7.69,
+   -13.82
+  ]
+ },
+ {
+  "id": "chair-18",
+  "label": "Chair 18",
+  "kind": "object",
+  "position": [
+   -1.59,
+   -19.29
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.75,
+  "bbox": [
+   -3.14,
+   -19.54,
+   -0.58,
+   -19.09
+  ]
+ },
+ {
+  "id": "chair-3",
+  "label": "Chair 19",
+  "kind": "object",
+  "position": [
+   -11.68,
+   -11.63
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.0,
+  "bbox": [
+   -11.98,
+   -12.13,
+   -11.3,
+   -11.19
+  ]
+ },
+ {
+  "id": "chair-32",
+  "label": "Chair 20",
+  "kind": "object",
+  "position": [
+   -6.32,
+   -16.06
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.38,
+  "bbox": [
+   -6.83,
+   -16.34,
+   -5.96,
+   -15.42
+  ]
+ },
+ {
+  "id": "chair-15",
+  "label": "Chair 21",
+  "kind": "object",
+  "position": [
+   -4.49,
+   -17.75
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.62,
+  "bbox": [
+   -4.97,
+   -17.85,
+   -3.94,
+   -17.69
+  ]
+ },
+ {
+  "id": "chair-7",
+  "label": "Chair 22",
+  "kind": "object",
+  "position": [
+   -9.65,
+   -13.83
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": 0.19,
+  "bbox": [
+   -10.05,
+   -14.28,
+   -9.11,
+   -13.46
+  ]
+ },
+ {
+  "id": "chair-30",
+  "label": "Chair 23",
+  "kind": "object",
+  "position": [
+   -12.31,
+   -11.87
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": 0.92,
+  "bbox": [
+   -12.51,
+   -12.29,
+   -12.14,
+   -11.57
+  ]
+ },
+ {
+  "id": "chair-45",
+  "label": "Chair 24",
+  "kind": "object",
+  "position": [
+   -11.8,
+   -12.52
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": 0.01,
+  "bbox": [
+   -12.27,
+   -12.71,
+   -11.63,
+   -12.2
+  ]
+ },
+ {
+  "id": "chair-25",
+  "label": "Chair 25",
+  "kind": "object",
+  "position": [
+   -14.08,
+   -11.0
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": 0.17,
+  "bbox": [
+   -14.59,
+   -11.56,
+   -13.75,
+   -10.61
+  ]
+ },
+ {
+  "id": "chair-23",
+  "label": "Chair 26",
+  "kind": "object",
+  "position": [
+   -7.64,
+   -16.1
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.26,
+  "bbox": [
+   -8.16,
+   -16.48,
+   -7.25,
+   -15.7
+  ]
+ },
+ {
+  "id": "chair-33",
+  "label": "Chair 27",
+  "kind": "object",
+  "position": [
+   -14.67,
+   -11.05
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": 0.09,
+  "bbox": [
+   -15.54,
+   -11.31,
+   -14.13,
+   -10.91
+  ]
+ },
+ {
+  "id": "chair-4",
+  "label": "Chair 28",
+  "kind": "object",
+  "position": [
+   -12.52,
+   -12.94
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": 0.2,
+  "bbox": [
+   -13.2,
+   -13.29,
+   -11.82,
+   -12.66
+  ]
+ },
+ {
+  "id": "chair-16",
+  "label": "Chair 29",
+  "kind": "object",
+  "position": [
+   -8.3,
+   -16.22
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.16,
+  "bbox": [
+   -8.92,
+   -16.44,
+   -7.87,
+   -16.07
+  ]
+ },
+ {
+  "id": "chair-21",
+  "label": "Chair 30",
+  "kind": "object",
+  "position": [
+   -4.08,
+   -19.63
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.8,
+  "bbox": [
+   -4.71,
+   -19.86,
+   -3.45,
+   -19.52
+  ]
+ },
+ {
+  "id": "chair-39",
+  "label": "Chair 31",
+  "kind": "object",
+  "position": [
+   -3.11,
+   -20.85
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.37,
+  "bbox": [
+   -3.65,
+   -20.93,
+   -2.09,
+   -20.76
+  ]
+ },
+ {
+  "id": "chair-9",
+  "label": "Chair 32",
+  "kind": "object",
+  "position": [
+   -9.87,
+   -15.92
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": 0.06,
+  "bbox": [
+   -10.12,
+   -16.23,
+   -9.43,
+   -15.45
+  ]
+ },
+ {
+  "id": "chair-42",
+  "label": "Chair 33",
+  "kind": "object",
+  "position": [
+   -7.57,
+   -18.17
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.32,
+  "bbox": [
+   -7.84,
+   -18.26,
+   -7.34,
+   -18.07
+  ]
+ },
+ {
+  "id": "chair-41",
+  "label": "Chair 34",
+  "kind": "object",
+  "position": [
+   -4.47,
+   -20.97
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.42,
+  "bbox": [
+   -4.96,
+   -21.04,
+   -3.79,
+   -20.91
+  ]
+ },
+ {
+  "id": "chair-5",
+  "label": "Chair 35",
+  "kind": "object",
+  "position": [
+   -5.29,
+   -21.03
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.67,
+  "bbox": [
+   -5.94,
+   -21.11,
+   -4.6,
+   -20.93
+  ]
+ },
+ {
+  "id": "chair-37",
+  "label": "Chair 36",
+  "kind": "object",
+  "position": [
+   -6.54,
+   -20.88
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.33,
+  "bbox": [
+   -7.26,
+   -21.24,
+   -5.92,
+   -20.73
+  ]
+ },
+ {
+  "id": "chair-20",
+  "label": "Chair 37",
+  "kind": "object",
+  "position": [
+   -11.29,
+   -17.29
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.02,
+  "bbox": [
+   -11.41,
+   -17.44,
+   -11.18,
+   -17.22
+  ]
+ },
+ {
+  "id": "chair-40",
+  "label": "Chair 38",
+  "kind": "object",
+  "position": [
+   -12.45,
+   -16.48
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": 0.36,
+  "bbox": [
+   -12.92,
+   -16.78,
+   -11.89,
+   -16.32
+  ]
+ },
+ {
+  "id": "chair-29",
+  "label": "Chair 39",
+  "kind": "object",
+  "position": [
+   -12.06,
+   -16.87
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": 0.25,
+  "bbox": [
+   -12.34,
+   -17.12,
+   -11.69,
+   -16.61
+  ]
+ },
+ {
+  "id": "chair-36",
+  "label": "Chair 40",
+  "kind": "object",
+  "position": [
+   -9.64,
+   -19.79
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.49,
+  "bbox": [
+   -9.91,
+   -19.95,
+   -9.41,
+   -19.54
+  ]
+ },
+ {
+  "id": "chair-13",
+  "label": "Chair 41",
+  "kind": "object",
+  "position": [
+   -13.11,
+   -18.86
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": 0.24,
+  "bbox": [
+   -13.43,
+   -19.1,
+   -12.67,
+   -18.62
+  ]
+ },
+ {
+  "id": "chair-19",
+  "label": "Chair 42",
+  "kind": "object",
+  "position": [
+   -14.72,
+   -18.98
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.45,
+  "bbox": [
+   -15.34,
+   -19.36,
+   -14.11,
+   -18.55
+  ]
+ },
+ {
+  "id": "chair-10",
+  "label": "Chair 43",
+  "kind": "object",
+  "position": [
+   -15.93,
+   -19.07
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.51,
+  "bbox": [
+   -16.05,
+   -19.55,
+   -15.43,
+   -18.74
+  ]
+ },
+ {
+  "id": "chair-26",
+  "label": "Chair 44",
+  "kind": "object",
+  "position": [
+   -14.13,
+   -21.02
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -1.03,
+  "bbox": [
+   -15.01,
+   -21.43,
+   -13.62,
+   -20.54
+  ]
+ },
+ {
+  "id": "chair-8",
+  "label": "Chair 45",
+  "kind": "object",
+  "position": [
+   -15.87,
+   -20.14
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.97,
+  "bbox": [
+   -15.98,
+   -20.71,
+   -15.43,
+   -19.5
+  ]
+ },
+ {
+  "id": "chair-35",
+  "label": "Chair 46",
+  "kind": "object",
+  "position": [
+   -15.65,
+   -20.89
+  ],
+  "tags": [
+   "chair",
+   "seating"
+  ],
+  "height": -0.95,
+  "bbox": [
+   -15.84,
+   -21.41,
+   -15.31,
+   -20.55
+  ]
+ },
+ {
+  "id": "curtain-5",
+  "label": "Curtain 1",
+  "kind": "object",
+  "position": [
+   -2.49,
+   -0.6
+  ],
+  "tags": [
+   "curtain",
+   "decor"
+  ],
+  "height": 2.85,
+  "bbox": [
+   -2.53,
+   -1.33,
+   -2.44,
+   -0.05
+  ]
+ },
+ {
+  "id": "curtain-1",
+  "label": "Curtain 2",
+  "kind": "object",
+  "position": [
+   -15.65,
+   -3.24
+  ],
+  "tags": [
+   "curtain",
+   "decor"
+  ],
+  "height": 3.91,
+  "bbox": [
+   -15.88,
+   -4.34,
+   -15.15,
+   -1.99
+  ]
+ },
+ {
+  "id": "curtain-3",
+  "label": "Curtain 3",
+  "kind": "object",
+  "position": [
+   -15.88,
+   -4.72
+  ],
+  "tags": [
+   "curtain",
+   "decor"
+  ],
+  "height": 4.12,
+  "bbox": [
+   -16.22,
+   -5.44,
+   -15.78,
+   -3.37
+  ]
+ },
+ {
+  "id": "curtain-4",
+  "label": "Curtain 4",
+  "kind": "object",
+  "position": [
+   -16.24,
+   -9.64
+  ],
+  "tags": [
+   "curtain",
+   "decor"
+  ],
+  "height": 3.24,
+  "bbox": [
+   -16.32,
+   -11.16,
+   -15.83,
+   -8.32
+  ]
+ },
+ {
+  "id": "curtain-6",
+  "label": "Curtain 5",
+  "kind": "object",
+  "position": [
+   -16.21,
+   -11.89
+  ],
+  "tags": [
+   "curtain",
+   "decor"
+  ],
+  "height": 2.71,
+  "bbox": [
+   -16.27,
+   -13.02,
+   -15.95,
+   -10.66
+  ]
+ },
+ {
+  "id": "curtain-2",
+  "label": "Curtain 6",
+  "kind": "object",
+  "position": [
+   -16.11,
+   -16.35
+  ],
+  "tags": [
+   "curtain",
+   "decor"
+  ],
+  "height": 2.36,
+  "bbox": [
+   -16.23,
+   -17.73,
+   -15.7,
+   -14.53
+  ]
+ },
+ {
+  "id": "door-1",
+  "label": "Door",
+  "kind": "object",
+  "position": [
+   -0.58,
+   -2.42
+  ],
+  "tags": [
+   "access",
+   "door",
+   "doorway",
+   "entrance",
+   "exit"
+  ],
+  "height": 3.57,
+  "bbox": [
+   -0.63,
+   -2.98,
+   -0.55,
+   -1.7
+  ]
+ },
+ {
+  "id": "laptop-2",
+  "label": "Laptop 1",
+  "kind": "object",
+  "position": [
+   -5.82,
+   -6.67
+  ],
+  "tags": [
+   "display",
+   "laptop"
+  ],
+  "height": 0.66,
+  "bbox": [
+   -6.05,
+   -6.87,
+   -5.59,
+   -6.56
+  ]
+ },
+ {
+  "id": "laptop-1",
+  "label": "Laptop 2",
+  "kind": "object",
+  "position": [
+   -9.18,
+   -12.56
+  ],
+  "tags": [
+   "display",
+   "laptop"
+  ],
+  "height": -0.06,
+  "bbox": [
+   -9.38,
+   -12.98,
+   -8.94,
+   -12.13
+  ]
+ },
+ {
+  "id": "screen-1",
+  "label": "Screen",
+  "kind": "object",
+  "position": [
+   -9.08,
+   0.25
+  ],
+  "tags": [
+   "display",
+   "screen"
+  ],
+  "height": 3.66,
+  "bbox": [
+   -11.56,
+   0.1,
+   -6.54,
+   0.48
+  ]
+ },
+ {
+  "id": "seat-1",
+  "label": "Seat",
+  "kind": "object",
+  "position": [
+   -12.86,
+   -19.03
+  ],
+  "tags": [
+   "seat",
+   "seating"
+  ],
+  "height": -0.01,
+  "bbox": [
+   -13.22,
+   -19.2,
+   -12.45,
+   -18.85
+  ]
+ },
+ {
+  "id": "table-7",
+  "label": "Table 1",
+  "kind": "object",
+  "position": [
+   -8.3,
+   -4.85
+  ],
+  "tags": [
+   "dining",
+   "table"
+  ],
+  "height": -1.03,
+  "bbox": [
+   -9.67,
+   -5.84,
+   -6.31,
+   -3.74
+  ]
+ },
+ {
+  "id": "table-1",
+  "label": "Table 2",
+  "kind": "object",
+  "position": [
+   -14.76,
+   -2.44
+  ],
+  "tags": [
+   "dining",
+   "table"
+  ],
+  "height": 0.89,
+  "bbox": [
+   -15.61,
+   -3.28,
+   -13.65,
+   -1.72
+  ]
+ },
+ {
+  "id": "table-5",
+  "label": "Table 3",
+  "kind": "object",
+  "position": [
+   -8.97,
+   -10.04
+  ],
+  "tags": [
+   "dining",
+   "table"
+  ],
+  "height": -0.07,
+  "bbox": [
+   -9.47,
+   -10.99,
+   -8.27,
+   -9.76
+  ]
+ },
+ {
+  "id": "table-6",
+  "label": "Table 4",
+  "kind": "object",
+  "position": [
+   -9.45,
+   -12.14
+  ],
+  "tags": [
+   "dining",
+   "table"
+  ],
+  "height": -0.0,
+  "bbox": [
+   -10.17,
+   -13.48,
+   -8.34,
+   -11.4
+  ]
+ },
+ {
+  "id": "table-4",
+  "label": "Table 5",
+  "kind": "object",
+  "position": [
+   -13.99,
+   -11.37
+  ],
+  "tags": [
+   "dining",
+   "table"
+  ],
+  "height": 0.11,
+  "bbox": [
+   -14.81,
+   -12.75,
+   -13.13,
+   -10.84
+  ]
+ },
+ {
+  "id": "table-2",
+  "label": "Table 6",
+  "kind": "object",
+  "position": [
+   -12.42,
+   -13.55
+  ],
+  "tags": [
+   "dining",
+   "table"
+  ],
+  "height": -0.15,
+  "bbox": [
+   -13.59,
+   -14.86,
+   -11.72,
+   -13.03
+  ]
+ },
+ {
+  "id": "table-3",
+  "label": "Table 7",
+  "kind": "object",
+  "position": [
+   -15.63,
+   -19.51
+  ],
+  "tags": [
+   "dining",
+   "table"
+  ],
+  "height": -0.76,
+  "bbox": [
+   -16.0,
+   -20.15,
+   -14.53,
+   -18.92
+  ]
+ },
+ {
+  "id": "zone-entry",
+  "label": "Walk start",
+  "kind": "zone",
+  "position": [
+   -0.0,
+   -0.0
+  ],
+  "tags": [
+   "start",
+   "entry",
+   "entrance",
+   "aisle"
+  ],
+  "height": 1.0
+ },
+ {
+  "id": "zone-end",
+  "label": "Walk end",
+  "kind": "zone",
+  "position": [
+   -10.65,
+   -13.84
+  ],
+  "tags": [
+   "end",
+   "far end",
+   "aisle"
+  ],
+  "height": 1.0
+ }
+]

@@ -1,0 +1,447 @@
+[
+ {
+  "id": "shelf-1",
+  "label": "Shelf 1",
+  "kind": "object",
+  "position": [
+   -9.67,
+   -6.82
+  ],
+  "tags": [
+   "rack",
+   "shelf",
+   "shelving",
+   "stock",
+   "storage"
+  ],
+  "height": 7.29,
+  "bbox": [
+   -11.02,
+   -7.03,
+   -8.31,
+   -6.7
+  ]
+ },
+ {
+  "id": "shelf-2",
+  "label": "Shelf 2",
+  "kind": "object",
+  "position": [
+   -6.89,
+   4.26
+  ],
+  "tags": [
+   "rack",
+   "shelf",
+   "shelving",
+   "stock",
+   "storage"
+  ],
+  "height": 6.1,
+  "bbox": [
+   -8.22,
+   4.22,
+   -5.41,
+   4.47
+  ]
+ },
+ {
+  "id": "shelf-7",
+  "label": "Shelf 3",
+  "kind": "object",
+  "position": [
+   -2.67,
+   -6.96
+  ],
+  "tags": [
+   "rack",
+   "shelf",
+   "shelving",
+   "stock",
+   "storage"
+  ],
+  "height": 7.58,
+  "bbox": [
+   -4.43,
+   -7.25,
+   -1.07,
+   -6.83
+  ]
+ },
+ {
+  "id": "shelf-13",
+  "label": "Shelf 4",
+  "kind": "object",
+  "position": [
+   -1.28,
+   4.31
+  ],
+  "tags": [
+   "rack",
+   "shelf",
+   "shelving",
+   "stock",
+   "storage"
+  ],
+  "height": 6.95,
+  "bbox": [
+   -2.73,
+   4.26,
+   0.05,
+   4.56
+  ]
+ },
+ {
+  "id": "shelf-10",
+  "label": "Shelf 5",
+  "kind": "object",
+  "position": [
+   0.85,
+   4.45
+  ],
+  "tags": [
+   "rack",
+   "shelf",
+   "shelving",
+   "stock",
+   "storage"
+  ],
+  "height": 7.16,
+  "bbox": [
+   -1.16,
+   4.3,
+   2.4,
+   4.71
+  ]
+ },
+ {
+  "id": "shelf-11",
+  "label": "Shelf 6",
+  "kind": "object",
+  "position": [
+   0.36,
+   -7.01
+  ],
+  "tags": [
+   "rack",
+   "shelf",
+   "shelving",
+   "stock",
+   "storage"
+  ],
+  "height": 7.5,
+  "bbox": [
+   -1.38,
+   -7.23,
+   1.81,
+   -6.9
+  ]
+ },
+ {
+  "id": "shelf-12",
+  "label": "Shelf 7",
+  "kind": "object",
+  "position": [
+   3.47,
+   -7.02
+  ],
+  "tags": [
+   "rack",
+   "shelf",
+   "shelving",
+   "stock",
+   "storage"
+  ],
+  "height": 7.59,
+  "bbox": [
+   1.83,
+   -7.12,
+   4.68,
+   -6.94
+  ]
+ },
+ {
+  "id": "shelf-16",
+  "label": "Shelf 8",
+  "kind": "object",
+  "position": [
+   4.55,
+   4.65
+  ],
+  "tags": [
+   "rack",
+   "shelf",
+   "shelving",
+   "stock",
+   "storage"
+  ],
+  "height": 7.22,
+  "bbox": [
+   2.78,
+   4.57,
+   6.19,
+   4.84
+  ]
+ },
+ {
+  "id": "shelf-15",
+  "label": "Shelf 9",
+  "kind": "object",
+  "position": [
+   7.6,
+   4.69
+  ],
+  "tags": [
+   "rack",
+   "shelf",
+   "shelving",
+   "stock",
+   "storage"
+  ],
+  "height": 7.18,
+  "bbox": [
+   5.74,
+   4.59,
+   9.29,
+   4.83
+  ]
+ },
+ {
+  "id": "shelf-6",
+  "label": "Shelf 10",
+  "kind": "object",
+  "position": [
+   7.83,
+   -6.94
+  ],
+  "tags": [
+   "rack",
+   "shelf",
+   "shelving",
+   "stock",
+   "storage"
+  ],
+  "height": 7.29,
+  "bbox": [
+   6.51,
+   -7.02,
+   9.49,
+   -6.84
+  ]
+ },
+ {
+  "id": "shelf-17",
+  "label": "Shelf 11",
+  "kind": "object",
+  "position": [
+   10.92,
+   4.76
+  ],
+  "tags": [
+   "rack",
+   "shelf",
+   "shelving",
+   "stock",
+   "storage"
+  ],
+  "height": 6.96,
+  "bbox": [
+   9.2,
+   4.69,
+   12.44,
+   4.9
+  ]
+ },
+ {
+  "id": "shelf-3",
+  "label": "Shelf 12",
+  "kind": "object",
+  "position": [
+   11.52,
+   -6.97
+  ],
+  "tags": [
+   "rack",
+   "shelf",
+   "shelving",
+   "stock",
+   "storage"
+  ],
+  "height": 7.21,
+  "bbox": [
+   9.83,
+   -7.07,
+   12.97,
+   -6.89
+  ]
+ },
+ {
+  "id": "shelf-18",
+  "label": "Shelf 13",
+  "kind": "object",
+  "position": [
+   25.61,
+   4.7
+  ],
+  "tags": [
+   "rack",
+   "shelf",
+   "shelving",
+   "stock",
+   "storage"
+  ],
+  "height": 6.98,
+  "bbox": [
+   23.64,
+   4.44,
+   27.37,
+   4.86
+  ]
+ },
+ {
+  "id": "shelf-9",
+  "label": "Shelf 14",
+  "kind": "object",
+  "position": [
+   35.15,
+   -8.23
+  ],
+  "tags": [
+   "rack",
+   "shelf",
+   "shelving",
+   "stock",
+   "storage"
+  ],
+  "height": 7.76,
+  "bbox": [
+   34.18,
+   -8.39,
+   36.31,
+   -8.09
+  ]
+ },
+ {
+  "id": "shelf-5",
+  "label": "Shelf 15",
+  "kind": "object",
+  "position": [
+   39.58,
+   -8.91
+  ],
+  "tags": [
+   "rack",
+   "shelf",
+   "shelving",
+   "stock",
+   "storage"
+  ],
+  "height": 7.71,
+  "bbox": [
+   38.41,
+   -9.05,
+   41.47,
+   -8.76
+  ]
+ },
+ {
+  "id": "shelf-4",
+  "label": "Shelf 16",
+  "kind": "object",
+  "position": [
+   41.38,
+   -9.03
+  ],
+  "tags": [
+   "rack",
+   "shelf",
+   "shelving",
+   "stock",
+   "storage"
+  ],
+  "height": 7.74,
+  "bbox": [
+   39.69,
+   -9.12,
+   42.6,
+   -8.9
+  ]
+ },
+ {
+  "id": "shelf-14",
+  "label": "Shelf 17",
+  "kind": "object",
+  "position": [
+   42.76,
+   3.22
+  ],
+  "tags": [
+   "rack",
+   "shelf",
+   "shelving",
+   "stock",
+   "storage"
+  ],
+  "height": 7.26,
+  "bbox": [
+   40.75,
+   2.98,
+   44.38,
+   3.62
+  ]
+ },
+ {
+  "id": "shelf-8",
+  "label": "Shelf 18",
+  "kind": "object",
+  "position": [
+   50.86,
+   2.51
+  ],
+  "tags": [
+   "rack",
+   "shelf",
+   "shelving",
+   "stock",
+   "storage"
+  ],
+  "height": 7.37,
+  "bbox": [
+   49.03,
+   2.37,
+   52.02,
+   2.87
+  ]
+ },
+ {
+  "id": "zone-entry",
+  "label": "Aisle entrance",
+  "kind": "zone",
+  "position": [
+   -0.0,
+   0.0
+  ],
+  "tags": [
+   "start",
+   "entry",
+   "entrance",
+   "aisle"
+  ],
+  "height": 1.0
+ },
+ {
+  "id": "zone-end",
+  "label": "Aisle end",
+  "kind": "zone",
+  "position": [
+   70.12,
+   -4.72
+  ],
+  "tags": [
+   "end",
+   "far end",
+   "aisle"
+  ],
+  "height": 1.0
+ }
+]
