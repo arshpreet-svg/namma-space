@@ -65,7 +65,7 @@ Python, in the team repo under `pipeline/`:
 - `vortex2/` keyframe selection, refinement, nav grid, semantics, POI export.
 - `tools/` scene composition, POI generation and deterministic demo recorders.
 
-Command line for a new video is in the team repo's `SETUP.md`. In short: run `bench.harness` on the clip, then `vortex2.refine_run` to write a scene folder, then `vortex2.semantics` and `make_pois.py` for POIs. Needs Python 3.11 and an NVIDIA GPU with 6 GB or more. It does not run on a Mac.
+A ready-to-run Colab notebook is in [`notebooks/namma_space_colab.ipynb`](notebooks/namma_space_colab.ipynb) ([open in Colab](https://colab.research.google.com/github/arshpreet-svg/namma-space/blob/main/notebooks/namma_space_colab.ipynb)). Command line for a new video is in the team repo's `SETUP.md`. In short: run `bench.harness` on the clip, then `vortex2.refine_run` to write a scene folder, then `vortex2.semantics` and `make_pois.py` for POIs. Needs Python 3.11 and an NVIDIA GPU with 6 GB or more. It does not run on a Mac.
 
 ## Measured results
 
