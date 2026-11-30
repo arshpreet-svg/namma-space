@@ -59,13 +59,13 @@ Full text: [`docs/SOP_v2.md`](docs/SOP_v2.md). Summary:
 
 ## Reconstruction pipeline
 
-Python, in the team repo under `pipeline/`:
+Python, in `pipeline/` and `tools/` of this repository:
 
 - `bench/` reconstruction harness with VGGT, COLMAP and Depth Anything 3 backends, plus TUM benchmark scripts.
 - `vortex2/` keyframe selection, refinement, nav grid, semantics, POI export.
 - `tools/` scene composition, POI generation and deterministic demo recorders.
 
-A ready-to-run Colab notebook is in [`notebooks/namma_space_colab.ipynb`](notebooks/namma_space_colab.ipynb) ([open in Colab](https://colab.research.google.com/github/arshpreet-svg/namma-space/blob/main/notebooks/namma_space_colab.ipynb)). Command line for a new video is in the team repo's `SETUP.md`. In short: run `bench.harness` on the clip, then `vortex2.refine_run` to write a scene folder, then `vortex2.semantics` and `make_pois.py` for POIs. Needs Python 3.11 and an NVIDIA GPU with 6 GB or more. It does not run on a Mac.
+A ready-to-run Colab notebook is in [`notebooks/namma_space_colab.ipynb`](notebooks/namma_space_colab.ipynb) ([open in Colab](https://colab.research.google.com/github/arshpreet-svg/namma-space/blob/main/notebooks/namma_space_colab.ipynb)). Command line for a new video is in [`SETUP.md`](SETUP.md). In short: run `bench.harness` on the clip, then `vortex2.refine_run` to write a scene folder, then `vortex2.semantics` and `make_pois.py` for POIs. Needs Python 3.11 and an NVIDIA GPU with 6 GB or more. It does not run on a Mac.
 
 ## Measured results
 
@@ -151,7 +151,7 @@ The site is exported to `out/`. Leave `NEXT_PUBLIC_BASE_PATH` unset when hosting
 
 ## Repository map
 
-This repository holds the web app and the project documents.
+This repository holds the web app, the reconstruction pipeline, the capture app source and the project documents.
 
 | Path | Contents |
 |---|---|
@@ -163,15 +163,20 @@ This repository holds the web app and the project documents.
 | `src/components/world/` | 3D scene: mesh, player, POI pins, route ghost |
 | `src/components/hud/` | search, map, minimap, route banner, POI card |
 | `public/scenes/` | bundled scene data |
+| `pipeline/` | reconstruction: VGGT harness, refinement, nav grid, semantics, POIs, benchmarks |
+| `tools/` | POI generation, comparison-video composers, deterministic demo recorder |
+| `vortex-capture/` | Android capture app source (ARCore poses, IMU, coverage hints); unbuilt and untested |
+| `notebooks/` | Colab notebook that runs the pipeline on a free GPU |
+| `media/` | short web-app demo video, classroom reference video and stills |
 | `docs/` | capture SOP, benchmark, credits |
 
-The reconstruction pipeline, the original Vite viewer, an Android capture app and the demo videos are in the team repo: https://github.com/VICTOR-VIT-projects/loda-lasun-123. The weights it needs (VGGT and others) are downloaded separately from Hugging Face.
+The original Vite viewer, the 3-panel and 5-panel comparison videos and the raw stock footage are in the team repo: https://github.com/VICTOR-VIT-projects/loda-lasun-123. The footage is not copied here because it is third-party stock. The weights the pipeline needs (VGGT and others) are downloaded from Hugging Face on first run.
 
 ## Known limits
 
 - The bundled scenes were reconstructed from short stock clips, not from a space the team captured. They have little observed floor, so some routes cross inferred floor and the app flags this. A few POIs sit outside the walkable area and have no route (two in the office scene, one in the rack scene).
 - Reconstruction quality on dense rooms with many similar chairs and desks is weak, as the classroom check showed.
-- The Android capture app (ARCore poses, IMU, coverage hints) is source only. It has not been built or run on a device.
+- The Android capture app (`vortex-capture/`) is source only. It has not been built or run on a device.
 - Reconstruction does not run on a Mac or in the browser.
 
 ## Roadmap

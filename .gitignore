@@ -2,3 +2,11 @@ node_modules
 .next
 next-env.d.ts
 *.tsbuildinfo
+out
+venv/
+.venv/
+__pycache__/
+*.pyc
+data/
+*.log
+.DS_Store
