@@ -43,7 +43,7 @@ function Gate() {
 export default function Viewer() {
   const th = useTheme();
   const mode = useStore((s) => s.mode);
-  const bg = mode === 'light' ? '#e6ebf5' : th.bg;
+  const bg = mode === 'light' ? '#bcc5d6' : th.bg;
   const status = useStore((s) => s.sceneStatus);
 
   useEffect(() => {
@@ -72,7 +72,7 @@ export default function Viewer() {
         <Ghost />
         <Player />
         <EffectComposer multisampling={0}>
-          <Bloom intensity={mode === 'light' ? 0.12 : 0.85} luminanceThreshold={mode === 'light' ? 0.92 : 0.55} luminanceSmoothing={0.25} mipmapBlur />
+          <Bloom intensity={mode === 'light' ? 0.05 : 0.85} luminanceThreshold={mode === 'light' ? 0.92 : 0.55} luminanceSmoothing={0.25} mipmapBlur />
           <SMAA />
         </EffectComposer>
       </Canvas>

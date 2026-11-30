@@ -9,8 +9,8 @@ import { themeNow, isLight, useStore } from '@/lib/store';
 const S = 264;
 const RADIUS_M = 13;
 
-const ink = () => (isLight() ? '#0b1220' : '#fff');
-const inkA = (a: number) => (isLight() ? `rgba(11,18,32,${a})` : `rgba(255,255,255,${a})`);
+const ink = () => (isLight() ? '#1a2338' : '#fff');
+const inkA = (a: number) => (isLight() ? `rgba(26,35,56,${a})` : `rgba(255,255,255,${a})`);
 
 export function Minimap() {
   const cv = useRef<HTMLCanvasElement>(null);
@@ -35,7 +35,7 @@ export function Minimap() {
       ctx.beginPath();
       ctx.arc(c, c, c - 3, 0, Math.PI * 2);
       ctx.clip();
-      ctx.fillStyle = isLight() ? '#dbe3f2' : '#07090d';
+      ctx.fillStyle = isLight() ? '#c3ccdd' : '#07090d';
       ctx.fillRect(0, 0, S, S);
 
       ctx.translate(c, c);

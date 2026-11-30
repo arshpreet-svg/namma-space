@@ -19,7 +19,7 @@ export function mapCanvas(): HTMLCanvasElement | null {
   for (let i = 0; i < g.cells.length; i++) {
     const v = g.cells[i];
     const [r, gg, b, a] = light
-      ? v === FREE ? [206, 218, 240, 255] : v === PREDICTED ? [192, 206, 234, 255] : v === BLOCKED ? [70, 96, 160, 255] : [226, 232, 244, 255]
+      ? v === FREE ? [188, 199, 220, 255] : v === PREDICTED ? [176, 188, 212, 255] : v === BLOCKED ? [70, 96, 160, 255] : [206, 213, 228, 255]
       : v === FREE ? [34, 46, 72, 255] : v === PREDICTED ? [44, 60, 92, 255] : v === BLOCKED ? [122, 146, 214, 255] : [8, 10, 15, 255];
     img.data[i * 4] = r;
     img.data[i * 4 + 1] = gg;

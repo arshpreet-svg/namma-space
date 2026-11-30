@@ -31,8 +31,8 @@ const hit = (m: M) => {
   return best;
 };
 
-const ink = () => (isLight() ? '#0b1220' : '#fff');
-const inkA = (a: number) => (isLight() ? `rgba(11,18,32,${a})` : `rgba(255,255,255,${a})`);
+const ink = () => (isLight() ? '#1a2338' : '#fff');
+const inkA = (a: number) => (isLight() ? `rgba(26,35,56,${a})` : `rgba(255,255,255,${a})`);
 
 export function MapOverlay() {
   const cv = useRef<HTMLCanvasElement>(null);
