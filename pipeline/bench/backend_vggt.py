@@ -114,10 +114,11 @@ def reconstruct(frames, loop_close=True):
     from vggt.utils.geometry import unproject_depth_map_to_point_map
 
     dev = "cuda"
+    dt = torch.bfloat16 if torch.cuda.get_device_capability(0)[0] >= 8 else torch.float16
     model = VGGT.from_pretrained("facebook/VGGT-1B").eval()
     model.track_head = None
     model.point_head = None
-    model.aggregator.to(dev).to(torch.bfloat16)
+    model.aggregator.to(dev).to(dt)
     model.camera_head.to(dev)
     model.depth_head.to(dev)
     imgs = _prep(frames)
@@ -130,7 +131,7 @@ def reconstruct(frames, loop_close=True):
 
     def infer(idx):
         x = imgs[idx].to(dev)[None]
-        with torch.autocast("cuda", dtype=torch.bfloat16):
+        with torch.autocast("cuda", dtype=dt):
             toks, ps = model.aggregator(x)
         pose = model.camera_head(toks)[-1]
         depth, conf = model.depth_head(toks, images=x, patch_start_idx=ps, frames_chunk_size=1)
