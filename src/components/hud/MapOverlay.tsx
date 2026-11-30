@@ -4,7 +4,7 @@ import { useEffect, useRef } from 'react';
 import { CAT_COLOR, POIS, SIZE, poiById, zoneAt } from '@/lib/venue';
 import { drawMap } from '@/lib/mapimg';
 import { compassName, headingDeg, lockPointer, player } from '@/lib/player';
-import { themeNow, useStore } from '@/lib/store';
+import { themeNow, isLight, useStore } from '@/lib/store';
 import { nearestFree } from '@/lib/grid';
 
 const W = 1080;
@@ -31,6 +31,9 @@ const hit = (m: M) => {
   return best;
 };
 
+const ink = () => (isLight() ? '#0b1220' : '#fff');
+const inkA = (a: number) => (isLight() ? `rgba(11,18,32,${a})` : `rgba(255,255,255,${a})`);
+
 export function MapOverlay() {
   const cv = useRef<HTMLCanvasElement>(null);
   const mouse = useRef<M | null>(null);
@@ -48,7 +51,7 @@ export function MapOverlay() {
       ctx.scale(ppm, ppm);
       drawMap(ctx);
       if (s.path.length > 1) {
-        ctx.strokeStyle = '#fff';
+        ctx.strokeStyle = ink();
         ctx.lineWidth = 0.25;
         ctx.lineJoin = 'round';
         ctx.beginPath();
@@ -64,7 +67,7 @@ export function MapOverlay() {
       if (dp && dp.id === 'custom') {
         const x = ox + dp.x * ppm;
         const y = oz + dp.z * ppm;
-        ctx.fillStyle = '#fff';
+        ctx.fillStyle = ink();
         ctx.beginPath();
         ctx.arc(x, y, 8, 0, Math.PI * 2);
         ctx.fill();
@@ -74,13 +77,13 @@ export function MapOverlay() {
         const x = ox + p.x * ppm;
         const y = oz + p.z * ppm;
         const dest = p.id === s.destId;
-        ctx.fillStyle = dest ? '#fff' : CAT_COLOR[p.cat];
+        ctx.fillStyle = dest ? ink() : CAT_COLOR[p.cat];
         ctx.beginPath();
         ctx.arc(x, y, dest ? 9 : 7, 0, Math.PI * 2);
         ctx.fill();
         if (dest) {
           const k = (time % 1400) / 1400;
-          ctx.strokeStyle = `rgba(255,255,255,${1 - k})`;
+          ctx.strokeStyle = inkA(1 - k);
           ctx.lineWidth = 2;
           ctx.beginPath();
           ctx.arc(x, y, 10 + k * 18, 0, Math.PI * 2);
@@ -93,7 +96,7 @@ export function MapOverlay() {
       ctx.save();
       ctx.translate(ox + player.x * ppm, oz + player.z * ppm);
       ctx.rotate(-player.yaw);
-      ctx.fillStyle = '#fff';
+      ctx.fillStyle = ink();
       ctx.strokeStyle = '#1f5bff';
       ctx.lineWidth = 2.5;
       ctx.beginPath();
@@ -106,7 +109,7 @@ export function MapOverlay() {
       ctx.stroke();
       ctx.restore();
       const yp = (Math.sin(time / 300) + 1) / 2;
-      ctx.strokeStyle = `rgba(255,255,255,${0.7 - yp * 0.5})`;
+      ctx.strokeStyle = inkA(0.7 - yp * 0.5);
       ctx.lineWidth = 2;
       ctx.beginPath();
       ctx.arc(ox + player.x * ppm, oz + player.z * ppm, 14 + yp * 14, 0, Math.PI * 2);
@@ -115,7 +118,7 @@ export function MapOverlay() {
       const m = mouse.current;
       if (m) {
         const hp = hit(m);
-        ctx.strokeStyle = '#fff';
+        ctx.strokeStyle = ink();
         ctx.lineWidth = 2;
         ctx.beginPath();
         ctx.arc(m.x, m.y, 13, 0, Math.PI * 2);
@@ -135,7 +138,7 @@ export function MapOverlay() {
         const ly = Math.max(26, m.y - 30);
         ctx.fillStyle = 'rgba(31,91,255,0.95)';
         ctx.fillRect(lx, ly - 18, tw, 26);
-        ctx.fillStyle = '#fff';
+        ctx.fillStyle = ink();
         ctx.textAlign = 'left';
         ctx.fillText(label, lx + 10, ly);
         ctx.textAlign = 'center';

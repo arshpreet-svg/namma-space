@@ -42,6 +42,8 @@ function Gate() {
 
 export default function Viewer() {
   const th = useTheme();
+  const mode = useStore((s) => s.mode);
+  const bg = mode === 'light' ? '#e6ebf5' : th.bg;
   const status = useStore((s) => s.sceneStatus);
 
   useEffect(() => {
@@ -61,7 +63,7 @@ export default function Viewer() {
       }}
     >
       <Canvas camera={{ fov: 75, near: 0.05, far: 400, position: [player.x, SCENE.eye, player.z] }} dpr={[1, 2]}>
-        <color key={`c${th.bg}`} attach="background" args={[th.bg]} />
+        <color key={`c${bg}`} attach="background" args={[bg]} />
         <Lights />
         <Venue />
         <PoiPins />
@@ -70,7 +72,7 @@ export default function Viewer() {
         <Ghost />
         <Player />
         <EffectComposer multisampling={0}>
-          <Bloom intensity={0.85} luminanceThreshold={0.55} luminanceSmoothing={0.25} mipmapBlur />
+          <Bloom intensity={mode === 'light' ? 0.12 : 0.85} luminanceThreshold={mode === 'light' ? 0.92 : 0.55} luminanceSmoothing={0.25} mipmapBlur />
           <SMAA />
         </EffectComposer>
       </Canvas>

@@ -4,10 +4,13 @@ import { useEffect, useRef } from 'react';
 import { CAT_COLOR, POIS, poiById } from '@/lib/venue';
 import { drawMap } from '@/lib/mapimg';
 import { compassName, headingDeg, player } from '@/lib/player';
-import { themeNow, useStore } from '@/lib/store';
+import { themeNow, isLight, useStore } from '@/lib/store';
 
 const S = 264;
 const RADIUS_M = 13;
+
+const ink = () => (isLight() ? '#0b1220' : '#fff');
+const inkA = (a: number) => (isLight() ? `rgba(11,18,32,${a})` : `rgba(255,255,255,${a})`);
 
 export function Minimap() {
   const cv = useRef<HTMLCanvasElement>(null);
@@ -32,7 +35,7 @@ export function Minimap() {
       ctx.beginPath();
       ctx.arc(c, c, c - 3, 0, Math.PI * 2);
       ctx.clip();
-      ctx.fillStyle = '#07090d';
+      ctx.fillStyle = isLight() ? '#dbe3f2' : '#07090d';
       ctx.fillRect(0, 0, S, S);
 
       ctx.translate(c, c);
@@ -43,7 +46,7 @@ export function Minimap() {
       drawMap(ctx);
 
       if (s.path.length > 1) {
-        ctx.strokeStyle = '#ffffff';
+        ctx.strokeStyle = ink();
         ctx.lineWidth = 0.34;
         ctx.lineJoin = 'round';
         ctx.lineCap = 'round';
@@ -55,13 +58,13 @@ export function Minimap() {
 
       for (const p of POIS) {
         const dest = p.id === s.destId;
-        ctx.fillStyle = dest ? '#ffffff' : CAT_COLOR[p.cat];
+        ctx.fillStyle = dest ? ink() : CAT_COLOR[p.cat];
         ctx.beginPath();
         ctx.arc(p.x, p.z, dest ? 0.55 : 0.4, 0, Math.PI * 2);
         ctx.fill();
         if (dest) {
           const k = (time % 1400) / 1400;
-          ctx.strokeStyle = `rgba(255,255,255,${1 - k})`;
+          ctx.strokeStyle = inkA(1 - k);
           ctx.lineWidth = 0.12;
           ctx.beginPath();
           ctx.arc(p.x, p.z, 0.6 + k * 1.6, 0, Math.PI * 2);
@@ -70,7 +73,7 @@ export function Minimap() {
       }
       const cd = poiById(s.destId);
       if (cd && cd.id === 'custom') {
-        ctx.fillStyle = '#ffffff';
+        ctx.fillStyle = ink();
         ctx.beginPath();
         ctx.arc(cd.x, cd.z, 0.55, 0, Math.PI * 2);
         ctx.fill();
@@ -92,7 +95,7 @@ export function Minimap() {
           ctx.save();
           ctx.translate(c + Math.cos(a) * er, c + Math.sin(a) * er);
           ctx.rotate(a);
-          ctx.fillStyle = '#ffffff';
+          ctx.fillStyle = ink();
           ctx.beginPath();
           ctx.moveTo(8, 0);
           ctx.lineTo(-5, -6);
@@ -123,7 +126,7 @@ export function Minimap() {
 
       const age = (performance.now() - s.pingAt) / 1000;
       if (age < 1.4) {
-        ctx.strokeStyle = `rgba(255,255,255,${0.9 * (1 - age / 1.4)})`;
+        ctx.strokeStyle = inkA(0.9 * (1 - age / 1.4));
         ctx.lineWidth = 3;
         ctx.beginPath();
         ctx.arc(c, c, (age / 1.4) * (c - 6), 0, Math.PI * 2);
@@ -140,7 +143,7 @@ export function Minimap() {
       ctx.closePath();
       ctx.fill();
 
-      ctx.fillStyle = '#ffffff';
+      ctx.fillStyle = ink();
       ctx.strokeStyle = '#1f5bff';
       ctx.lineWidth = 2;
       ctx.beginPath();

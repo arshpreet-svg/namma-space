@@ -1,6 +1,6 @@
 :root {
-  --bg: #07090d;
-  --panel: rgba(16, 19, 27, 0.86);
+  --bg: var(--surf);
+  --panel: rgba(var(--surf-rgb), 0.86);
   --line: #2a3140;
   --cobalt: #1f5bff;
   --cobalt-hi: #5b8cff;
@@ -46,7 +46,7 @@ kbd {
   border: 1px solid #3a4560;
   border-bottom-width: 2px;
   border-radius: 3px;
-  background: #11151e;
+  background: var(--surf);
   color: var(--cobalt-soft);
 }
 
@@ -73,7 +73,7 @@ kbd {
 
 .panel {
   position: relative;
-  background: linear-gradient(135deg, rgba(24, 29, 41, 0.92), var(--panel));
+  background: linear-gradient(135deg, rgba(var(--surf-rgb), 0.92), var(--panel));
   clip-path: var(--cut);
   border-left: 3px solid var(--cobalt);
   backdrop-filter: blur(10px);
@@ -95,7 +95,7 @@ kbd {
 .vignette {
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse at center, transparent 55%, rgba(3, 5, 10, 0.7) 100%);
+  background: radial-gradient(ellipse at center, transparent 55%, rgba(var(--surf-rgb), 0.7) 100%);
 }
 .scan {
   position: absolute;
@@ -170,7 +170,7 @@ kbd {
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.16em;
-  background: rgba(16, 19, 27, 0.85);
+  background: rgba(var(--surf-rgb), 0.85);
   border-bottom: 2px solid var(--cobalt);
   clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
   transition: background 0.15s, color 0.15s;
@@ -248,7 +248,7 @@ kbd {
   align-items: center;
   gap: 8px;
   padding: 6px 12px;
-  background: rgba(16, 19, 27, 0.9);
+  background: rgba(var(--surf-rgb), 0.9);
   border-bottom: 2px solid var(--cobalt);
   font-size: 15px;
   letter-spacing: 0.06em;
@@ -270,7 +270,7 @@ kbd {
 .minimap {
   position: relative;
   border-radius: 50%;
-  box-shadow: 0 0 0 3px #0b0e15, 0 0 0 6px var(--cobalt), 0 0 28px rgba(var(--accent-rgb), 0.55), inset 0 0 30px rgba(0, 0, 0, 0.8);
+  box-shadow: 0 0 0 3px var(--surf), 0 0 0 6px var(--cobalt), 0 0 28px rgba(var(--accent-rgb), 0.55), inset 0 0 30px rgba(0, 0, 0, 0.8);
   overflow: visible;
 }
 .minimap canvas {
@@ -293,7 +293,7 @@ kbd {
   position: absolute;
   inset: 0;
   border-radius: 50%;
-  background: radial-gradient(circle, transparent 78%, rgba(7, 9, 13, 0.85) 79%);
+  background: radial-gradient(circle, transparent 78%, rgba(var(--surf-rgb), 0.85) 79%);
 }
 .mm-ticks {
   position: absolute;
@@ -343,7 +343,7 @@ kbd {
   left: 50%;
   transform: translateX(-50%);
   padding: 2px 12px;
-  background: #0b0e15;
+  background: var(--surf);
   border: 1px solid var(--cobalt);
   font-family: var(--f-display), sans-serif;
   font-size: 11px;
@@ -394,7 +394,7 @@ kbd {
   display: grid;
   gap: 6px;
   padding: 12px 14px;
-  background: rgba(10, 12, 18, 0.72);
+  background: rgba(var(--surf-rgb), 0.72);
   border-right: 2px solid var(--cobalt);
 }
 .controls div {
@@ -499,7 +499,7 @@ kbd {
   right: 0;
   bottom: 0;
   height: 4px;
-  background: #1a2030;
+  background: var(--surf);
 }
 .rt-bar i {
   display: block;
@@ -668,13 +668,13 @@ kbd {
 }
 .pc-actions .ghost,
 .r-act .ghost {
-  background: #1b2130;
+  background: var(--surf);
 }
 
 .overlay {
   position: absolute;
   inset: 0;
-  background: rgba(4, 6, 10, 0.72);
+  background: rgba(var(--surf-rgb), 0.72);
   backdrop-filter: blur(6px);
   display: flex;
   justify-content: center;
@@ -815,7 +815,7 @@ kbd {
   width: 100%;
   display: block;
   cursor: crosshair;
-  background: #07090d;
+  background: var(--surf);
   border: 1px solid var(--line);
 }
 
@@ -824,7 +824,7 @@ kbd {
   align-items: center;
   gap: 6px;
   padding: 3px 10px 3px 4px;
-  background: rgba(10, 13, 20, 0.88);
+  background: rgba(var(--surf-rgb), 0.88);
   border-bottom: 2px solid var(--cobalt);
   clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%);
   cursor: pointer;
@@ -867,7 +867,7 @@ kbd {
   z-index: 50;
   display: grid;
   place-items: center;
-  background: radial-gradient(ellipse at 50% 40%, #12214a 0%, #07090d 70%);
+  background: radial-gradient(ellipse at 50% 40%, #12214a 0%, var(--surf) 70%);
   overflow: hidden;
 }
 .intro-grid {
@@ -1007,7 +1007,7 @@ kbd {
   -webkit-mask: linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent);
   mask: linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent);
   border-bottom: 2px solid rgba(var(--hi-rgb), 0.5);
-  background: linear-gradient(180deg, rgba(10, 13, 20, 0.7), transparent);
+  background: linear-gradient(180deg, rgba(var(--surf-rgb), 0.7), transparent);
 }
 .tape-strip {
   position: absolute;
@@ -1098,7 +1098,7 @@ kbd {
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.14em;
-  background: linear-gradient(90deg, rgba(var(--accent-rgb), 0.55), rgba(10, 13, 20, 0.75) 70%, transparent);
+  background: linear-gradient(90deg, rgba(var(--accent-rgb), 0.55), rgba(var(--surf-rgb), 0.75) 70%, transparent);
   animation: feedIn 3.8s ease forwards;
 }
 .feed-item i {
@@ -1153,7 +1153,7 @@ kbd {
 }
 .vt-bar {
   height: 8px;
-  background: rgba(10, 13, 20, 0.85);
+  background: rgba(var(--surf-rgb), 0.85);
   border: 1px solid #2a3350;
   transform: skewX(-20deg);
   overflow: hidden;
@@ -1215,7 +1215,7 @@ kbd {
   stroke-dasharray: 3 7;
 }
 .w-seg path {
-  fill: rgba(16, 19, 27, 0.88);
+  fill: rgba(var(--surf-rgb), 0.88);
   stroke: rgba(var(--hi-rgb), 0.5);
   stroke-width: 1.5;
   cursor: pointer;
@@ -1283,7 +1283,7 @@ kbd {
 .boot {
   width: 320px;
   height: 4px;
-  background: #151b2b;
+  background: var(--surf);
   overflow: hidden;
 }
 .boot i {
@@ -1317,7 +1317,7 @@ kbd {
 }
 .pin-ico {
   background: var(--c);
-  color: #0a0d14;
+  color: var(--surf);
   width: 28px;
   height: 28px;
 }
@@ -1329,7 +1329,7 @@ kbd {
   font-size: 13px;
 }
 .pin.hot {
-  background: color-mix(in srgb, var(--c) 55%, #0a0d14);
+  background: color-mix(in srgb, var(--c) 55%, var(--surf));
   border-bottom-color: #fff;
 }
 .poi-card {
@@ -1364,7 +1364,7 @@ kbd {
 }
 .pc-actions .primary {
   background: var(--c);
-  color: #0a0d14;
+  color: var(--surf);
 }
 .eyebrow {
   font-size: 13px;
@@ -1560,7 +1560,7 @@ kbd {
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--c);
-  background: color-mix(in srgb, var(--c) 10%, #0d1019);
+  background: color-mix(in srgb, var(--c) 10%, var(--surf));
   border: 1px solid color-mix(in srgb, var(--c) 45%, transparent);
   clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%);
   transition: background 0.15s, color 0.15s;
@@ -1571,11 +1571,11 @@ kbd {
   opacity: 0.7;
 }
 .cchip:hover {
-  background: color-mix(in srgb, var(--c) 25%, #0d1019);
+  background: color-mix(in srgb, var(--c) 25%, var(--surf));
 }
 .cchip.on {
   background: var(--c);
-  color: #0a0d14;
+  color: var(--surf);
 }
 
 .zchips {
@@ -1594,12 +1594,12 @@ kbd {
   text-transform: uppercase;
   color: var(--c);
   border: 1px solid color-mix(in srgb, var(--c) 50%, transparent);
-  background: color-mix(in srgb, var(--c) 10%, #0d1019);
+  background: color-mix(in srgb, var(--c) 10%, var(--surf));
   transition: background 0.15s, color 0.15s;
 }
 .zchip:hover {
   background: var(--c);
-  color: #0a0d14;
+  color: var(--surf);
 }
 .here {
   color: #fff;
@@ -1636,7 +1636,7 @@ kbd {
   width: 150px;
   height: 150px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(var(--accent-rgb), 0.2), rgba(10, 13, 20, 0.55));
+  background: radial-gradient(circle, rgba(var(--accent-rgb), 0.2), rgba(var(--surf-rgb), 0.55));
   border: 2px solid rgba(var(--hi-rgb), 0.6);
   box-shadow: var(--glow);
   pointer-events: auto;
@@ -1663,7 +1663,7 @@ kbd {
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.14em;
-  background: rgba(10, 13, 20, 0.7);
+  background: rgba(var(--surf-rgb), 0.7);
   border: 2px solid var(--cobalt-hi);
   pointer-events: auto;
   touch-action: none;
@@ -1938,7 +1938,7 @@ kbd {
 .cine-bar {
   margin-top: 8px;
   height: 3px;
-  background: #1a2030;
+  background: var(--surf);
 }
 .cine-bar i {
   display: block;
@@ -1954,7 +1954,7 @@ kbd {
   min-width: 420px;
   text-align: center;
   padding: 14px 30px 18px;
-  background: rgba(10, 13, 20, 0.88);
+  background: rgba(var(--surf-rgb), 0.88);
   border-top: 2px solid var(--cobalt);
   clip-path: polygon(14px 0, calc(100% - 14px) 0, 100% 100%, 0 100%);
   animation: fade 0.3s;
@@ -2017,7 +2017,7 @@ kbd {
   box-shadow: var(--glow);
 }
 .hud[data-cine='1'] .vignette {
-  background: radial-gradient(ellipse at center, transparent 40%, rgba(3, 5, 10, 0.75) 100%);
+  background: radial-gradient(ellipse at center, transparent 40%, rgba(var(--surf-rgb), 0.75) 100%);
 }
 @media (max-width: 900px) {
   .toggles {
@@ -2044,4 +2044,50 @@ kbd {
   .rt-cancel {
     display: none !important;
   }
+}
+
+:root[data-mode="light"] {
+  --surf-rgb: 244, 247, 252;
+  --surf: #f4f7fc;
+  --ink: #0b1220;
+  --bg: #e6ebf5;
+  --panel: rgba(250, 252, 255, 0.9);
+  --line: #c3cde0;
+  --text: #0f1a2e;
+  --muted: #55627d;
+  --cobalt-soft: #2a4aa8;
+  --glow: 0 2px 12px rgba(var(--accent-rgb), 0.28);
+}
+
+:root[data-mode="light"] .panel,
+:root[data-mode="light"] .chip,
+:root[data-mode="light"] .card {
+  box-shadow: 0 2px 14px rgba(20, 40, 90, 0.14);
+}
+
+:root[data-mode="light"] .tk em,
+:root[data-mode="light"] .w-lab,
+:root[data-mode="light"] .here {
+  color: var(--ink);
+}
+
+:root[data-mode="light"] h1,
+:root[data-mode="light"] h2,
+:root[data-mode="light"] b {
+  text-shadow: none;
+}
+
+:root[data-mode="light"] .intro h1,
+:root[data-mode="light"] .arrived h1 {
+  color: var(--ink);
+  text-shadow: 0 2px 0 rgba(255, 255, 255, 0.8), 0 0 30px rgba(var(--accent-rgb), 0.35);
+}
+
+:root[data-mode="light"] .intro {
+  background: radial-gradient(ellipse at 50% 40%, #dce7ff 0%, var(--surf) 70%);
+}
+
+:root[data-mode="light"] .scan {
+  background: repeating-linear-gradient(0deg, #000 0 1px, transparent 1px 3px);
+  opacity: 0.04;
 }

@@ -59,6 +59,7 @@ type State = {
   preview: { start: number; path: Pt[] } | null;
   pingAt: number;
   theme: ThemeName;
+  mode: 'dark' | 'light';
   muted: boolean;
   feed: Feed[];
   push: (text: string) => void;
@@ -70,11 +71,14 @@ type State = {
   teleport: (id: string) => void;
   startPreview: () => void;
   cycleTheme: () => void;
+  toggleMode: () => void;
   toggleMute: () => void;
 };
 
 const savedTheme = (ls('nm-theme') as ThemeName) in THEMES ? (ls('nm-theme') as ThemeName) : 'cobalt';
+const savedMode: 'dark' | 'light' = ls('nm-mode') === 'light' ? 'light' : 'dark';
 const savedMute = ls('nm-muted') === '1';
+if (typeof document !== 'undefined') document.documentElement.dataset.mode = savedMode;
 if (typeof document !== 'undefined') applyThemeCss(THEMES[savedTheme]);
 setMuted(savedMute);
 
@@ -103,6 +107,7 @@ export const useStore = create<State>((set, get) => ({
   preview: null,
   pingAt: 0,
   theme: savedTheme,
+  mode: savedMode,
   muted: savedMute,
   feed: [],
   push: (text) => {
@@ -200,6 +205,14 @@ export const useStore = create<State>((set, get) => ({
     set({ theme: next });
     get().push(`STYLE · ${THEMES[next].label}`);
   },
+  toggleMode: () => {
+    const next = get().mode === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.mode = next;
+    lsSet('nm-mode', next);
+    sfx.chip();
+    set({ mode: next });
+    get().push(next === 'light' ? 'LIGHT MODE' : 'DARK MODE');
+  },
   toggleMute: () => {
     const m = !get().muted;
     setMuted(m);
@@ -211,3 +224,5 @@ export const useStore = create<State>((set, get) => ({
 
 export const useTheme = () => THEMES[useStore((s) => s.theme)];
 export const themeNow = () => THEMES[useStore.getState().theme];
+
+export const isLight = () => useStore.getState().mode === 'light';

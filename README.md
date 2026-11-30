@@ -8,6 +8,7 @@ Other scenes: `?scene=rack`, `?scene=fabric`, `?scene=derelict`. Remove `nocine`
 
 ## What it does
 
+- **Light and dark mode.** Toggle with `L` or the sun/moon button; the choice is remembered.
 - **Walkthrough.** First-person movement with WASD and mouse, sprint, minimap, compass and a full map overlay. Touch controls on mobile.
 - **POI tagging.** Every labelled room, zone or object appears as a pin in the 3D scene. Aim at a pin and select it to open its card (name, category, footprint, height).
 - **Spatial search.** Press `/` to search by name or category, filter by category, and either route to the result or jump to it. `Tab` opens a quick-find wheel.
@@ -27,6 +28,7 @@ Other scenes: `?scene=rack`, `?scene=fabric`, `?scene=derelict`. Remove `nocine`
 | M | map |
 | P | preview route |
 | X | cancel route |
+| L | light / dark mode |
 | H | help |
 
 ## Run locally

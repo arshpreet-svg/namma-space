@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
-import { LayoutGrid, Map as MapIcon, Search, Volume2, VolumeX } from 'lucide-react';
+import { LayoutGrid, Map as MapIcon, Moon, Search, Sun, Volume2, VolumeX } from 'lucide-react';
 import { useStore } from '@/lib/store';
 import { lockPointer, player, unlockPointer } from '@/lib/player';
 import { SCENE, poiById } from '@/lib/venue';
@@ -79,6 +79,7 @@ function Controls() {
     ['TAB', 'Quick find'],
     ['P', 'Preview route'],
     ['C', 'Style'],
+    ['L', 'Light / dark'],
     ['V', 'Sound'],
     ['X', 'Cancel route'],
     ['ESC', 'Free cursor'],
@@ -138,6 +139,7 @@ export function Hud() {
   const cinematic = useStore((s) => s.cinematic);
   const preview = useStore((s) => s.preview);
   const muted = useStore((s) => s.muted);
+  const mode = useStore((s) => s.mode);
   const overlayNow = overlay;
 
   useEffect(() => {
@@ -218,6 +220,9 @@ export function Hud() {
       <div className="toggles">
         <button className="chip sq" title="Sound (V)" onClick={() => useStore.getState().toggleMute()}>
           {muted ? <VolumeX size={16} /> : <Volume2 size={16} />}
+        </button>
+        <button className="chip sq" title="Light / dark (L)" onClick={() => useStore.getState().toggleMode()}>
+          {mode === 'light' ? <Moon size={16} /> : <Sun size={16} />}
         </button>
         <button className="chip sq" title="Style (C)" onClick={() => useStore.getState().cycleTheme()}>
           <i className="sw" />

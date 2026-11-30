@@ -100,6 +100,10 @@ export function Controller() {
         s.cycleTheme();
         return;
       }
+      if (e.code === 'KeyL') {
+        s.toggleMode();
+        return;
+      }
       if (e.code === 'KeyV') {
         s.toggleMute();
         return;
